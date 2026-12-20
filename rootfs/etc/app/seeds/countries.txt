@@ -1,0 +1,10 @@
+CA
+ID
+JP
+KR
+RO
+RU
+TH
+TW
+US
+VN
